@@ -37,4 +37,8 @@ public class Ejemplo01 {
         int[][] arreglo4 = {{10, 20}, {100, 200, 300}};
     }
     
+    /*
+    La funcion ".lenght" en un arreglo bidimensional nos muestra el numero
+    de las filas. 
+    */
 }
